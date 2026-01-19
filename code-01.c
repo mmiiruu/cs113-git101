@@ -1,5 +1,6 @@
 #include <stdio.h>
 int main(){
-    puts("Hello Git");
+    char text[] = "Hello Git";
+    printf("%s",text);
     return 0;
 }
